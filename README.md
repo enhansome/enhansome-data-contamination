@@ -76,13 +76,13 @@ In this paper list, we tag each paper with one or more labels defined in the tab
     </details>
 3. **LiveBench: A Challenging, Contamination-Free LLM Benchmark** (GitHub, 14 June 2024) ![](https://img.shields.io/badge/Preventative-blue)![](https://img.shields.io/badge/Dataset-orange) <br />
    *Colin White, Samuel Dooley, Manley Roberts, Arka Pal, Benjamin Feuer, Siddhartha Jain, Ravid Shwartz-Ziv, Neel Jain, Khalid Saifullah, Siddartha Naidu, Chinmay Hegde, Yann LeCun, Tom Goldstein, Willie Neiswanger, Micah Goldblum*
-   \[[paper](https://livebench.ai/livebench.pdf)] \[[code](https://github.com/LiveBench/LiveBench) ⭐ 1,357 | 🐛 197 | 🌐 Python | 📅 2026-10-18]
+   \[[paper](https://livebench.ai/livebench.pdf)] \[[code](https://github.com/LiveBench/LiveBench) ⭐ 1,359 | 🐛 11 | 🌐 Python | 📅 2026-11-30]
     <details><summary><b>Abstract</b></summary>
     Test set contamination, wherein test data from a benchmark ends up in a newer model’s training set, is a well-documented obstacle for fair LLM evaluation and can quickly render benchmarks obsolete. To mitigate this, many recent benchmarks crowdsource new prompts and evaluations from human or LLM judges; however, these can introduce significant biases, and break down when scoring hard questions. In this work, we introduce a new benchmark for LLMs designed to be immune to both test set contamination and the pitfalls of LLM judging and human crowdsourcing. We release LiveBench, the first benchmark that (1) contains frequently updated questions from recent information sources, (2) scores answers automatically according to objective ground-truth values, and (3) contains a wide variety of challenging tasks, spanning math, coding, reasoning, language, instruction following, and data analysis. To achieve this, LiveBench contains questions that are based on recently-released math competitions, arXiv papers, news articles, and datasets, and it contains harder, contamination-free versions of tasks from previous benchmarks such as Big-Bench Hard, AMPS, bAbI, and IFEval. We evaluate many prominent closed-source models, as well as dozens of open-source models ranging from 0.5B to 110B in size. LiveBench is difficult, with top models achieving below 60% accuracy. We release all questions, code, and model answers. Questions will be added and updated on a monthly basis, and we will release new tasks and harder versions of tasks over time so that LiveBench can distinguish between the capabilities of LLMs as they improve in the future. We welcome community engagement and collaboration for expanding the benchmark tasks and models.
     </details>
 4. **Recent Advances in Large Langauge Model Benchmarks against Data Contamination: From Static to Dynamic Evaluation** (arXiv, 23 Feb 2025) ![](https://img.shields.io/badge/Survey-cyan) <br />
    *Simin Chen, Yiming Chen, Zexin Li, Yifan Jiang, Zhongwei Wan, Yixin He, Dezhi Ran, Tianle Gu, Haizhou Li, Tao Xie, Baishakhi Ray*
-   \[[paper](https://arxiv.org/abs/2502.17521)] \[[website](https://github.com/SeekingDream/Static-to-Dynamic-LLMEval) ⭐ 492 | 🐛 0 | 📅 2026-09-28]
+   \[[paper](https://arxiv.org/abs/2502.17521)] \[[website](https://github.com/SeekingDream/Static-to-Dynamic-LLMEval) ⭐ 492 | 🐛 2 | 📅 2026-09-28]
     <details><summary><b>Abstract</b></summary>
     Data contamination has received increasing attention in the era of large language models (LLMs) due to their reliance on vast Internet-derived training corpora. To mitigate the risk of potential data contamination, LLM benchmarking has undergone a transformation from static to dynamic benchmarking. In this work, we conduct an in-depth analysis of existing static to dynamic benchmarking methods aimed at reducing data contamination risks. We first examine methods that enhance static benchmarks and identify their inherent limitations. We then highlight a critical gap-the lack of standardized criteria for evaluating dynamic benchmarks. Based on this observation, we propose a series of optimal design principles for dynamic benchmarking and analyze the limitations of existing dynamic benchmarks. This survey provides a concise yet comprehensive overview of recent advancements in data contamination research, offering valuable insights and a clear guide for future research efforts. We maintain a GitHub repository to continuously collect both static and dynamic benchmarking methods for LLMs. The repository can be found at this link.
     </details>
@@ -950,7 +950,7 @@ A reference list of contamination detectors and contamination indices is as foll
 
 Some open-sourced evaluation tools provide the **decontamination** option, which leverages contamination detectors to eliminate compromised test instances during evaluation and delivers more trustworthy evaluation results. Exemplary evaluation tools of this kind are:
 
-* [Language Model Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) ⭐ 14,558 | 🐛 1,425 | 🌐 Python | 📅 2026-11-04 \[[docs](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/docs/decontamination.md) ⭐ 14,558 | 🐛 1,425 | 🌐 Python | 📅 2026-11-04]
+* [Language Model Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) ⭐ 14,560 | 🐛 1,434 | 🌐 Python | 📅 2026-11-04 \[[docs](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/docs/decontamination.md) ⭐ 14,560 | 🐛 1,434 | 🌐 Python | 📅 2026-11-04]
 * [LLM Decontaminator](https://github.com/lm-sys/llm-decontaminator) ⭐ 326 | 🐛 4 | 🌐 Python | 📅 2023-12-20
 * ......
 
@@ -1021,7 +1021,7 @@ There are cases where we miss important work in this field. We welcome opening P
 
 ## 🤝 Acknowledgement
 
-We referred to the template of [Knowledge Editing for LLMs Papers](https://github.com/zjunlp/KnowledgeEditingPapers) ⭐ 1,257 | 🐛 0 | 📅 2026-08-20 when building this paper list. Thanks to its authors for their impressive work!
+We referred to the template of [Knowledge Editing for LLMs Papers](https://github.com/zjunlp/KnowledgeEditingPapers) ⭐ 1,258 | 🐛 0 | 📅 2026-08-20 when building this paper list. Thanks to its authors for their impressive work!
 
 ***
 
@@ -1048,4 +1048,4 @@ We referred to the template of [Knowledge Editing for LLMs Papers](https://githu
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
