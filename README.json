@@ -18,10 +18,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-09-01T01:33:19Z",
-                "open_issues": 133,
+                "open_issues": 160,
                 "owner": "stanford-crfm",
                 "repo": "helm",
-                "stars": 2981,
+                "stars": 3005,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:07.323Z"
@@ -42,7 +42,7 @@
                 "open_issues": 2,
                 "owner": "microsoftarchive",
                 "repo": "promptbench",
-                "stars": 2817,
+                "stars": 2816,
                 "topics": [
                   "adversarial-attacks",
                   "benchmark",
@@ -68,11 +68,11 @@
                 "id": 814138036,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T00:06:54Z",
-                "open_issues": 12,
+                "last_commit": "2026-12-16T21:19:29Z",
+                "open_issues": 49,
                 "owner": "LiveBench",
                 "repo": "LiveBench",
-                "stars": 1360,
+                "stars": 1367,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:07.323Z"
@@ -93,7 +93,7 @@
                 "open_issues": 1,
                 "owner": "SeekingDream",
                 "repo": "Static-to-Dynamic-LLMEval",
-                "stars": 492,
+                "stars": 493,
                 "topics": [
                   "benchmark",
                   "dynamic-evaluation",
@@ -122,7 +122,7 @@
                 "open_issues": 4,
                 "owner": "lm-sys",
                 "repo": "llm-decontaminator",
-                "stars": 326,
+                "stars": 327,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:07.323Z"
@@ -140,10 +140,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-09T15:14:30Z",
-                "open_issues": 9,
+                "open_issues": 14,
                 "owner": "eth-sri",
                 "repo": "matharena",
-                "stars": 300,
+                "stars": 307,
                 "topics": [
                   "evaluating-models",
                   "llm"
@@ -330,7 +330,7 @@
                 "open_issues": 10,
                 "owner": "seketeam",
                 "repo": "EvoCodeBench",
-                "stars": 73,
+                "stars": 75,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:07.323Z"
@@ -399,7 +399,28 @@
                 "open_issues": 6,
                 "owner": "xuhaoxh",
                 "repo": "infini-gram-mini",
-                "stars": 62,
+                "stars": 64,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T21:15:07.323Z"
+            },
+            {
+              "node_type": "item",
+              "title": "How Much are LLMs Contaminated? A Comprehensive Survey and the LLMSanitize Library (arXiv, 31 Mar 2024) Mathieu Ravaut, Bosheng Ding, Fangkai Jiao, Hailin Chen, Xingxuan Li, Ruochen Zhao, Chengwei Qin, Caiming Xiong, Shafiq Joty [paper",
+              "description": "ntunlp/LLMSanitize",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "An open-source library for contamination detection in NLP datasets and Large Language Models (LLMs).",
+                "homepage": null,
+                "id": 761552614,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2024-08-13T20:34:35Z",
+                "open_issues": 1,
+                "owner": "ntunlp",
+                "repo": "LLMSanitize",
+                "stars": 61,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:07.323Z"
@@ -456,27 +477,6 @@
                   "large-language-models",
                   "leakage-detection"
                 ]
-              },
-              "first_seen": "2026-08-28T21:15:07.323Z"
-            },
-            {
-              "node_type": "item",
-              "title": "How Much are LLMs Contaminated? A Comprehensive Survey and the LLMSanitize Library (arXiv, 31 Mar 2024) Mathieu Ravaut, Bosheng Ding, Fangkai Jiao, Hailin Chen, Xingxuan Li, Ruochen Zhao, Chengwei Qin, Caiming Xiong, Shafiq Joty [paper",
-              "description": "ntunlp/LLMSanitize",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "An open-source library for contamination detection in NLP datasets and Large Language Models (LLMs).",
-                "homepage": null,
-                "id": 761552614,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2024-08-13T20:34:35Z",
-                "open_issues": 1,
-                "owner": "ntunlp",
-                "repo": "LLMSanitize",
-                "stars": 60,
-                "topics": []
               },
               "first_seen": "2026-08-28T21:15:07.323Z"
             },
@@ -746,7 +746,7 @@
                 "license": null,
                 "last_commit": "2024-08-03T07:46:44Z",
                 "open_issues": 0,
-                "owner": "WisdomShell",
+                "owner": "pkukcl",
                 "repo": "FreeEval",
                 "stars": 19,
                 "topics": []
@@ -790,7 +790,7 @@
                 "open_issues": 0,
                 "owner": "shahriargolchin",
                 "repo": "time-travel-in-llms",
-                "stars": 16,
+                "stars": 17,
                 "topics": [
                   "data-contamination",
                   "guided-instruction",
@@ -1416,11 +1416,11 @@
                 "id": 290909192,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-04T14:34:40Z",
-                "open_issues": 1443,
+                "last_commit": "2026-12-21T14:44:09Z",
+                "open_issues": 1816,
                 "owner": "EleutherAI",
                 "repo": "lm-evaluation-harness",
-                "stars": 14569,
+                "stars": 14800,
                 "topics": [
                   "evaluation-framework",
                   "language-model",
@@ -1445,7 +1445,7 @@
                 "open_issues": 4,
                 "owner": "lm-sys",
                 "repo": "llm-decontaminator",
-                "stars": 326,
+                "stars": 327,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:07.323Z"
@@ -1460,7 +1460,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T08:15:37.962Z",
+    "last_updated": "2027-01-01T18:34:12.130Z",
     "original_repository_info": {
       "archived": false,
       "description": "The Paper List on Data Contamination for Large Language Models Evaluation.",
