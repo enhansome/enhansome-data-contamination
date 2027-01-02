@@ -18,10 +18,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-09-01T01:33:19Z",
-                "open_issues": 160,
+                "open_issues": 161,
                 "owner": "stanford-crfm",
                 "repo": "helm",
-                "stars": 3005,
+                "stars": 3006,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:07.323Z"
@@ -69,7 +69,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-12-16T21:19:29Z",
-                "open_issues": 49,
+                "open_issues": 50,
                 "owner": "LiveBench",
                 "repo": "LiveBench",
                 "stars": 1367,
@@ -140,7 +140,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-09T15:14:30Z",
-                "open_issues": 14,
+                "open_issues": 16,
                 "owner": "eth-sri",
                 "repo": "matharena",
                 "stars": 307,
@@ -1417,10 +1417,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-12-21T14:44:09Z",
-                "open_issues": 1816,
+                "open_issues": 1832,
                 "owner": "EleutherAI",
                 "repo": "lm-evaluation-harness",
-                "stars": 14800,
+                "stars": 14810,
                 "topics": [
                   "evaluation-framework",
                   "language-model",
@@ -1460,7 +1460,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2027-01-01T18:34:12.130Z",
+    "last_updated": "2027-01-02T17:07:05.658Z",
     "original_repository_info": {
       "archived": false,
       "description": "The Paper List on Data Contamination for Large Language Models Evaluation.",
